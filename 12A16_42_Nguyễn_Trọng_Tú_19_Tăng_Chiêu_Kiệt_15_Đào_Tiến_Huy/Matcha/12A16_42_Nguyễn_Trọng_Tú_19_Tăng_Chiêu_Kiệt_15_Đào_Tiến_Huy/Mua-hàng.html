@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đặt Mua Hàng</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mua Hàng</h1>
+        
+    </header>
+
+    <main>
+       
+
+        <section class="order-form">
+            <h2>Thông Tin Đặt Hàng</h2>
+            <form id="order-form" action="12A16_42_Nguyễn_Trọng_Tú_19_Tăng_Chiêu_Kiệt_15_Đào_Tiến_Huy_WEB.html">
+                <label for="name">Tên:</label>
+                <input type="text" id="name" required>
+                <label for="address">Địa chỉ giao hàng:</label>
+                <input type="text" id="address" required>
+                <label for="phone">Số điện thoại:</label>
+                <input type="text" id="phone" required>
+               
+
+                <fieldset>
+                    <div id="ship">  
+                        <label for= "ship" id="trans">Phương thức vận chuyển:</label>
+
+                        <div id="way1"><label>Nhanh (đ30.000)<input type ="radio" name="ship" value="Nhanh"required></label></div>
+
+                        <div id="way2"><label>Tiết kiệm (đ10.000-đ15.000)<input type ="radio" name="ship" value="Tiết kiệm"required></label></div>
+            
+                        <div id="way3"><label>Hỏa tốc (đ35.000-đ40.000)<input type ="radio" name="ship" value="Hỏa tốc"required></label></div>
+                    </div>
+                    <div id="pay">
+                        <label for= "pay" id="payment">Phương thức thanh toán:</label>
+
+                        <div id="pay1"><label>Thanh toán khi nhận hàng <input type ="radio" name="pay" value="nhận-hàng"required></label></div>
+
+                        <div id="pay2"><label>Ví điện tử<input type ="radio" name="pay" value="Ví"required></label></div>
+            
+                        <div id="pay3"><label>Thẻ tín dụng/Thẻ ghi nợ<input type ="radio" name="pay" value="Thẻ"required></label></div>
+                    </div>
+
+                </fieldset> 
+                <button type="submit">Đặt Hàng</button>     
+            </form>
+
+        </section>
+    </main>
+
+
+    <footer>
+        <p>&copy; 2025 Ẩm Thực Việt</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,251 @@
+nav {	
+	background-color: #3277a8;
+	padding: 0;
+	align-items:center;
+	overflow: hidden;
+	display: flex;
+	flex-wrap: nowrap;
+}
+#logo {
+	    align-items: center;
+		float: left;
+		height:85%;
+
+	}
+
+#slogan {
+	align-items: center;
+	padding: 7px 0px 7px 0px;
+}
+
+.taskbar {
+	display: flex;
+	flex-wrap:nowrap;
+	padding:10px 10px;
+	flex: 30%;
+
+}
+
+.menubar {flex: 70%;
+	display: flex;
+	flex-wrap: wrap;
+
+}
+
+.brand {flex: 30%;
+padding: 5px 0px 0px 0px;}
+
+#search {flex:70%;
+align-items: center;
+text-align: left;
+padding: 0;
+display: flex;
+flex-wrap: nowrap;
+}
+
+#search form {
+	display: flex;
+	flex-wrap: nowrap;
+	flex: 93%;
+}
+
+#search input {text-align: left;
+	height: 36px;
+    font-family: Times New Roman;
+    font-size: 21px;
+    flex: 96%;
+    padding:0px 0px 0px 10px ;
+
+}
+
+#search button {
+	flex: 4%;
+	margin: 0;
+	height:40px;
+	padding: 0;
+
+}
+
+#search button img { height: 100%;
+width: 100%;
+background-color:white;
+padding: 0;
+
+}
+
+#search p {flex: 2%}
+#search a {flex: 5%}
+#search img { width: 50%;
+	height: 50%;
+	padding: 0px 3px 0px 0px; }
+.menu a { 
+	color: white;
+	padding: 10px 10px 10px 10px ;
+	/*display: block;*/
+	text-align: center;
+	float: center;
+	align-items: center;
+	text-decoration: none;
+	margin: 0;
+	flex: 4%;
+	
+}
+.menu {	float: right;
+	flex: 100%;
+	display: flex;
+	flex-wrap: nowrap;
+	
+}
+
+.menu p {flex: 33% ;}
+
+.menu a:hover {
+	background-color: white;
+	color: black;
+    height: 18px;
+  
+}
+
+
+select {font-family: Times New Roman;
+	float: right;
+	flex: 4%;
+	padding: 0px 0px 0px 10px ;
+	margin: 10px 0px 18px 0px;
+}
+
+#lang {align-items: center;}
+
+
+.danhsach {display: flex;
+		justify-content: space-between;
+		align-items: center;
+		padding: 20px;
+	}
+
+.monan { text-align:center; }
+
+footer {
+	background-color: #3277a8;
+	color: white;
+	padding: 10px 20px;
+	text-align: center;
+}
+
+footer > a {
+	color: white;
+}
+
+.flex-container {
+	display: flex;
+	flex-wrap: nowrap;
+}
+
+.danhmuc {
+	flex: 15%;
+	background-color:#32a89e ;
+	color: white;
+}
+
+.danhsach {
+	flex: 83%;
+	display: flex;
+	flex-wrap: wrap ;
+	width: 90%;
+	padding:0px 20px;
+}
+
+.monan {
+	flex: 20%;
+	padding: 5px 5px 5px 5px;
+	margin: 10px 10px;
+	font- family: Arial,sans-serif;
+	text-align:center; 
+}
+
+#anhmon {
+	width: 55%;
+	height:200px;
+}
+
+p#giatien {
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	font-weight: bold;
+	color: #32a89e;
+}
+
+#Mục {
+	padding: 5px 5px;
+	margin: 0;
+}
+#sp {padding: 10px 10px;}
+
+.tenmon {
+	margin:0;
+	padding: 0;
+	text-align: center;
+}
+
+#Mục a {color: white;
+	padding: 10px 10px;
+	/*display: block;*/
+	text-align: left;
+	text-decoration: none;
+	margin: 12px 0px 0px 0px;}
+
+#Mục a:hover {
+	background-color: white;
+	color: black;
+}
+
+#sp a {color: white;
+	padding: 10px 10px;
+	/*display: block;*/
+	text-align: ;
+	text-decoration: none;
+	margin: 12px 0px 0px 0px;}
+
+#sp a:hover {
+	background-color: white;
+	color: black;
+}
+
+#mua a {background-color: red;
+padding: 5px 22px;
+margin: 30px 30px 30px 30px;
+text-align: center; 
+text-decoration: none;
+color: white;
+}
+
+#mua {margin:0px 0px 0px 0px;
+padding: 10px 10px;}
+
+#them a {background-color: #32a89e ;
+padding: 5px 5px;
+margin: 30px 30px 30px 30px;
+text-align: center;
+text-decoration: none;
+color: white;}
+
+#them {margin:0;
+padding: 0px 10px;}
+
+#hongtra {color: white;
+	border-color: white;
+	background-color:#3277a8 ;
+	padding: 10px 10px;
+	/*display: block;*/
+	text-align: ;
+	text-decoration: none;
+	margin: 0px 0px 0px 0px;}
+
+#hongtra a {color: white;
+	font-weight:bold;
+	padding: 10px 10px;
+	/*display: block;*/
+	text-align: ;
+	text-decoration: none;
+	margin: 12px 0px 0px 0px;}

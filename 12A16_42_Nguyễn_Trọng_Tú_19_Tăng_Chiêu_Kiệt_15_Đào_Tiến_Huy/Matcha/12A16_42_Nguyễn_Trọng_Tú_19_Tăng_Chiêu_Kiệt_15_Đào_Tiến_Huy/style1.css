@@ -1,0 +1,219 @@
+
+
+body {
+    font-family: Times New Roman, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #0073e6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+}
+
+h2 { text-align:center; }
+
+main {
+    padding: 20px;
+}
+
+.product-list {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.product {
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 200px;
+}
+
+.product img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+button {
+    background-color: #28a745;
+    color: white;
+    border: none;
+    padding: 10px;
+    margin-top: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #218838;
+}
+
+.cart {
+    margin-top: 30px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.cart ul {
+    list-style: none;
+    padding: 0;
+}
+
+.cart li {
+    margin-bottom: 10px;
+}
+
+.order-form {
+    margin-top: 30px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.order-form label {
+    display: block;
+    margin-top: 10px;
+}
+
+.order-form input {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.order-form button {
+    margin-top: 20px;
+    background-color: #0073e6;
+    color: white;
+    padding: 10px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    font-family: Times New Roman;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+
+#order-form > label {font-size: 20px;
+    font-weight: bold;}
+
+#trans {font-size: 20px;
+    font-weight: bold;
+}
+#payment {font-size: 20px;
+    font-weight: bold;
+}
+
+fieldset label {font-size: 17px;
+  }
+
+
+fieldset {display: flex;
+flex-wrap: nowrap;
+}
+
+#ship {flex:50%;}
+
+#pay {flex:50%;}
+
+
+#way1 label input {
+padding: 0px 0px 0px 10px;
+margin: 0px 0px 0px 30px; 
+}
+
+#way1 > label {display: inline-flex;
+    align-items: center;
+padding: 0px 10px 0px 5px;
+gap: 204px;
+}
+
+#way2 { width: 500px }
+
+#way2 input {
+padding: 0px 0px 0px 10px;
+margin: 0px 0px 0px 30px; 
+
+}
+
+#way2 > label {display: inline-flex;
+    align-items: center;
+padding: 0px 10px 0px 5px;
+width: 500px ;
+} 
+
+#way3 input {
+padding: 0px 0px 0px 10px;
+margin: 0px 0px 0px 15px;  
+}
+
+#way3 > label {display: inline-flex;
+    align-items: center;
+    padding: 0px 10px 0px 5px;
+    width: 514px;
+}  
+
+#pay1 label input {
+padding: 0px 0px 0px 10px;
+margin: 0px 0px 0px 30px; 
+}
+
+#pay1 > label {display: inline-flex;
+    align-items: center;
+padding: 0px 10px 0px 5px;
+width: 600px;
+
+}
+
+#pay2 {  }
+
+#pay2 input {float: right;
+padding: 0px 0px 0px 10px;
+margin: 0; 
+flex: 51%;
+width: 690px;
+
+}
+
+#pay2 > label {display: inline-flex;
+    align-items: center;
+padding: 10px 10px 0px 5px;
+width: 691px ;
+flex: 49%;
+} 
+
+#pay3 input {
+padding: 0px 0px 0px 10px;
+margin: 0px 0px 0px 15px; 
+flex: 47%; 
+}
+
+#pay3 > label {display: inline-flex;
+    align-items: center;
+    padding: 20px 10px 0px 5px;
+    flex: 53%;
+    width: 579px;
+    }
